@@ -1,0 +1,29 @@
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\TRAJJ_Company.exe.config
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\TRAJJ_Company.exe
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\TRAJJ_Company.pdb
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\Microsoft.Bcl.HashCode.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Buffers.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Collections.Immutable.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Data.SqlClient.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Formats.Nrbf.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Memory.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Numerics.Vectors.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Reflection.Metadata.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Resources.Extensions.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\bin\Debug\net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.csproj.AssemblyReference.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.csproj.SuggestedBindingRedirects.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ_Company.exe.config
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.FrmBooking.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.FrmHomePage.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.FrmLogin.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.FrmRegister.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.MDIadmin.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\CARRENTALBUSINESS.Properties.Resources.resources
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.csproj.GenerateResource.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.csproj.CoreCompileInputs.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Company.sourcelink.json
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ Co.C7D00229.Up2Date
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ_Company.exe
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\obj\Debug\net472\TRAJJ_Company.pdb

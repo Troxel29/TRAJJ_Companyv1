@@ -1,0 +1,6 @@
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\bin\Debug\UserAppLibrary.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\bin\Debug\UserAppLibrary.pdb
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\obj\Debug\UserAppLibrary.csproj.AssemblyReference.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\obj\Debug\UserAppLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\obj\Debug\UserAppLibrary.dll
+C:\Users\Troxel\source\repos\TRAJJ-Companyv2\UserAppLibrary\obj\Debug\UserAppLibrary.pdb

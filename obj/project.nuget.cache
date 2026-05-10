@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZAUdOKVOna8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Troxel\\source\\repos\\TRAJJ-Companyv2\\TRAJJ Company.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Troxel\\.nuget\\packages\\microsoft.bcl.hashcode\\6.0.0\\microsoft.bcl.hashcode.6.0.0.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.collections.immutable\\10.0.7\\system.collections.immutable.10.0.7.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.data.sqlclient\\4.8.5\\system.data.sqlclient.4.8.5.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.formats.nrbf\\10.0.7\\system.formats.nrbf.10.0.7.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.numerics.vectors\\4.6.1\\system.numerics.vectors.4.6.1.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.reflection.metadata\\10.0.7\\system.reflection.metadata.10.0.7.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.resources.extensions\\10.0.7\\system.resources.extensions.10.0.7.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
+    "C:\\Users\\Troxel\\.nuget\\packages\\system.valuetuple\\4.6.2\\system.valuetuple.4.6.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'System.Data.SqlClient' 4.8.5 has a known high severity vulnerability, https://github.com/advisories/GHSA-98g6-xh36-x2p7",
+      "projectPath": "C:\\Users\\Troxel\\source\\repos\\TRAJJ-Companyv2\\TRAJJ Company.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Troxel\\source\\repos\\TRAJJ-Companyv2\\TRAJJ Company.csproj",
+      "libraryId": "System.Data.SqlClient",
+      "targetGraphs": [
+        "net472",
+        "net472/win-x86"
+      ]
+    }
+  ]
+}
